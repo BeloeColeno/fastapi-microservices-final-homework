@@ -20,6 +20,61 @@
 - Собраны Docker-образы обоих сервисов.
 - Проверено сохранение SQLite-данных при пересоздании контейнера с тем же именованным томом.
 
+## Скриншоты проверки
+
+<details>
+<summary>Swagger-документация обоих сервисов</summary>
+
+**ToDo**
+
+![Swagger-документация ToDo](docs/screenshots/01-todo-docs.png)
+
+**Short URL**
+
+![Swagger-документация Short URL](docs/screenshots/02-shorturl-docs.png)
+
+</details>
+
+<details>
+<summary>Доступность документации и результаты API-тестов</summary>
+
+**Ответы `/docs` и `/openapi.json`**
+
+![Проверка Swagger и OpenAPI](docs/screenshots/03-docs-openapi-check.png)
+
+**Проверка ToDo**
+
+![Результат проверки API ToDo](docs/screenshots/04-todo-api-check.png)
+
+**Проверка Short URL**
+
+![Результат проверки API Short URL](docs/screenshots/05-shorturl-api-check.png)
+
+</details>
+
+<details>
+<summary>Сохранение данных после перезапуска Docker-контейнеров</summary>
+
+Запись создавалась через API. После перезапуска контейнера данные повторно проверялись через API с подключённым именованным томом.
+
+**ToDo: создание задачи**
+
+![Создание задачи ToDo](docs/screenshots/06-todo-create.png)
+
+**ToDo: задача доступна после перезапуска контейнера**
+
+![Задача ToDo после перезапуска](docs/screenshots/07-todo-after-restart.png)
+
+**Short URL: создание ссылки**
+
+![Создание короткой ссылки](docs/screenshots/08-shorturl-create.png)
+
+**Short URL: ссылка доступна после перезапуска контейнера**
+
+![Статистика ссылки после перезапуска](docs/screenshots/09-shorturl-after-restart.png)
+
+</details>
+
 ## Локальный запуск
 
 Из корня проекта создайте и активируйте виртуальное окружение, затем установите зависимости:
