@@ -62,7 +62,7 @@ docker run -d --name shorturl-service -p 8001:80 -v shorturl_data:/app/data shor
 
 Docker-образы опубликованы в публичном Docker Hub:
 
-- GitHub: **ожидает публикации**
+- GitHub — [fastapi-microservices-final-homework](https://github.com/BeloeColeno/fastapi-microservices-final-homework)
 - Docker Hub — [todo-service:latest](https://hub.docker.com/r/beloecoleno/todo-service)
 - Docker Hub — [shorturl-service:latest](https://hub.docker.com/r/beloecoleno/shorturl-service)
 
@@ -75,4 +75,4 @@ docker run -d -p 8000:80 -v todo_data:/app/data beloecoleno/todo-service:latest
 docker run -d -p 8001:80 -v shorturl_data:/app/data beloecoleno/shorturl-service:latest
 ```
 
-Ссылку на GitHub добавьте после публикации репозитория и укажите все три ссылки в отчёте для LMS. Не добавляйте пароли или токены в репозиторий.
+Ссылки на публичный GitHub-репозиторий и Docker Hub укажите в отчёте для LMS. Не добавляйте пароли или токены в репозиторий.
